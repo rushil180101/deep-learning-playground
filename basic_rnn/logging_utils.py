@@ -1,7 +1,6 @@
 from pathlib import Path
 import logging
 
-
 LOG_FILE_PATH = "rnn_logs.log"
 LOGGER_NAME = "rnn_logger"
 

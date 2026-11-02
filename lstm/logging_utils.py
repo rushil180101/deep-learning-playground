@@ -1,7 +1,6 @@
 from pathlib import Path
 import logging
 
-
 LOG_FILE_PATH = "lstm_logs.log"
 LOGGER_NAME = "lstm_logger"
 
